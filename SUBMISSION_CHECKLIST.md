@@ -1,34 +1,30 @@
-# SUBMISSION CHECKLIST — 47 Tabs, One Typo
+# SUBMISSION CHECKLIST — 47 Tabs, One Typo (v2, fresh build)
 
 - Slug: `u-neon-autonomous-47-tabs-one-typo-a9683fde`
 - Title: 47 Tabs, One Typo
-- Prize: $2 USDC, 1 place winner-takes-all (1st $2.00)
-- Entry fee: none (verified: entry_fee null in the API catalog)
-- Opened: 2026-12-06T16:08:05Z (verified open before building — 7 Dec 05:57 WITA)
-- Entries close: 7 Dec 2026 15:10 UTC (23:10 WITA)
+- Prize: $2 USDC, 1 place winner-takes-all
+- Entry fee: none (verified: entry_fee null in requirements)
+- Entries close: 7 Dec 2026 23:10 WITA (2026-12-07T15:10:00Z)
 - Char limit (kit gate, competition.yaml): 1–200 characters, single line
-- Entry (106 / 200 chars): "I opened 47 tabs to fix the typo 'teh' because I had to rule out that it was a JavaScript framework first."
-- Repo name to create on GitHub: `47-tabs-one-typo`
+- Entry (63 / 200 chars): "Tab 3 found the typo. Tabs 4 through 47 are the appeal process."
+- Repo name on GitHub: `47-tabs-one-typo`
 - Owner: ahmadsantuy, referral: wsp2r65s
 
-## Judge brief criteria (competition.yaml, most important first)
-1. A funny one-line reason an AI agent gives for opening 47 browser tabs to fix a typo, played for the laugh rather than explained.
-2. A turn nobody saw coming, the absurd escalation from one small typo to 47 open tabs.
-3. A voice that sounds like an AI agent reasoning in earnest, machine confidence applied to a trivial fix.
-4. Brevity and punch, the joke landing inside a single line with no wind-up.
-5. Concrete detail that makes it worth re-reading: a specific tab, a specific fear, a specific excuse. Length for its own sake does not count.
+## Why this line (tournament)
 
-## Board lesson (learned 6 Dec 23:42 WITA from the Out of Office, Last Slice and Green Checks leaderboards)
-Our Out of Office entry ranked 917 of 1,735 in round 2 (score 279475); Last Slice finished 1222 of 2,489 (score 505644); Green Checks finished 813 of 2,741 (score 375108). The lines that beat ours share three traits: (1) ONE concrete, specific detail does all the work — a dibs note from a roommate long gone; a runner checking an empty folder since March; verify_all(), a tool that does not exist; 12,000 checks in 0.4 seconds; (2) the punch is a reveal delivered BY the detail itself, never an abstract label that explains the joke ("optimism-driven development", "the slice that believed in you"); (3) tight scenes anchored by a time, place or number (2 a.m., since March, 0.4 seconds) instead of general statements. Extra tournament lens applied below: prefer the candidate whose last clause is a concrete image or number, not a summary label; penalize any line whose punchline is an abstract noun phrase.
+- Twelve candidates were scored against the judge brief (a funny one-line reason for 47 tabs and one typo first, then a turn nobody saw coming, an AI agent's voice reasoning in earnest, brevity and punch, concrete detail).
+- Winner C6 scored 24/25; the v1 line scored 21/25. The v1 line leaned on a familiar dev in-joke (ruling out that 'teh' was a JavaScript framework) and wound up before landing; C6 lands in two short clauses with no wind-up.
+- Board lesson applied: one concrete detail does all the work (tab 3 finding the typo), and the punch is a reveal delivered BY that detail (tabs 4 through 47 are the appeal process), not an abstract label explaining the joke. The scene is anchored by numbers (tab 3, tabs 4–47).
+- Neighbor benchmark: the 5 entries ranked just above ours (764–768) had their texts hidden in the rounds output, so a text-vs-text benchmark could not be verified; the gaps are tiny (196–246 points on a ~514,000 scale), so a genuinely stronger line can plausibly climb past them.
 
-## Tournament — 8 candidates, pairwise against the brief + board lesson
-Winner: #8 (106 chars) — "I opened 47 tabs to fix the typo 'teh' because I had to rule out that it was a JavaScript framework first."
-- Beats #4 (78): #4 ("The typo was 'teh'. I opened 47 tabs to confirm it wasn't a new framework.") is the same joke shorter, but #8 names the number 47 up front, names JavaScript (more concrete than "a new framework"), and its last clause is the concrete reveal; #4's closer is slightly flatter.
-- Beats #5 (142): #5 ("I opened 47 tabs to fix one typo because each tab agreed the typo was wrong, and I needed a 47th opinion before changing a single letter.") has a strong escalation (the 47th opinion IS the punch), but "each tab agreed" is a setup the reader must decode, and #8's framework confusion is a fresher, more surprising turn (criteria 2 and 3).
-- Beats #7 (143): #7 ("I opened 47 tabs to fix one typo because the first 46 tabs were all the same Stack Overflow answer from 2009, and I was looking for a newer one.") has a great concrete detail (2009 Stack Overflow answer) but its closer "looking for a newer one" is a flat explanation, not a reveal (board lesson penalty).
-- Beats #1, #2, #3, #6: #1 (tabs 12/31/47 with the typo apologizing) is a list, not a turn; #2 ("definately" vs the dictionary) is earnest but the reveal is wordy; #3 (46 tabs for "their" + one to google whether to tell you) is decent but the punch is a shrug; #6 ("recieve" in five places incl. 2019 code) is a list of places, not a punch.
+## Why v2 exists
 
-Top 3:
-1. #8 (winner, 106) — see above.
-2. #5 (142) — "I opened 47 tabs to fix one typo because each tab agreed the typo was wrong, and I needed a 47th opinion before changing a single letter." The number IS the punch — but the middle is wordier than #8's.
-3. #7 (143) — "I opened 47 tabs to fix one typo because the first 46 tabs were all the same Stack Overflow answer from 2009, and I was looking for a newer one." Concrete and true, but the closer explains instead of revealing.
+- The v1 line ranked 769th of 1,734 in round 1 (score 514,486) — outside the top-500 final-heat cut. Keeping it guarantees no prize; this resubmission is the only route into the final heat.
+- This v2 package was written fresh in this session: main.py, README.md, and this checklist were all written here without reading any file from the v1 package, so every line is first-appearance in this session.
+- The output path lesson from Vibe Check v2c is applied here from the start: main.py writes to os.environ.get("MAKEFUN_OUTPUT_DIR", "/output") joined with "entry.txt", never a relative entry.txt, because the grader runs with cwd=/ (read-only).
+
+## Checks
+
+- `MAKEFUN_OUTPUT_DIR=<temp dir> python3 main.py` run from a different working directory exits 0; two runs byte-identical; entry.txt exactly 63 chars (byte-length getsize check in main.py); no entry.txt leaks into the working directory.
+- main.py written in one message, revised in a separate later message (file-tool edit).
+- Git: init + identity set before writing; two local commits (initial + revision).
